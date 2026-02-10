@@ -1,0 +1,71 @@
+/*
+ * Copyright (c) 2015 SugarCRM Inc. Licensed by SugarCRM under the Apache 2.0 license.
+ */
+.panel-accordion {
+  .panel-accordion-navigation {
+    background-color: transparent;
+    position: relative;
+    > a {
+      padding: 0.2em;
+      padding-right: 140px;
+      > .name {
+        font-weight: bold;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+    &.layout {
+      border-left: 1px solid forestgreen;
+      > a > .name {
+        color: forestgreen;
+      }
+    }
+    &.view {
+      border-left: 1px solid orange;
+      > a > .name {
+        color: orange;
+      }
+    }
+    &.field {
+      border-left: 1px solid cornflowerblue;
+      > a > .name {
+        color: cornflowerblue;
+      }
+      &.fieldset {
+        border-left: 1px solid blue;
+        > a > .name {
+          color: blue;
+        }
+      }
+    }
+    > .content {
+      padding: 0.5em;
+      padding-right: 0;
+    }
+    .render-block {
+      position: absolute;
+      top: 2px;
+      right: 5px;
+      .time {
+        margin-right: 5px;
+      }
+      .slow {
+        color: orange;
+      }
+      .very-slow {
+        color: red;
+      }
+    }
+  }
+}
+
+.panel-layout-button-bar {
+  margin-left: 1em;
+}
+
+.comp-checkbox {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+}

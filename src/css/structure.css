@@ -1,0 +1,52 @@
+/*
+ * Copyright (c) 2015 SugarCRM Inc. Licensed by SugarCRM under the Apache 2.0 license.
+ */
+.panel-accordion .panel-accordion-navigation {
+  background-color: transparent;
+  position: relative; }
+  .panel-accordion .panel-accordion-navigation > a {
+    padding: 0.2em;
+    padding-right: 140px; }
+    .panel-accordion .panel-accordion-navigation > a > .name {
+      font-weight: bold; }
+      .panel-accordion .panel-accordion-navigation > a > .name:hover {
+        text-decoration: underline; }
+  .panel-accordion .panel-accordion-navigation.layout {
+    border-left: 1px solid forestgreen; }
+    .panel-accordion .panel-accordion-navigation.layout > a > .name {
+      color: forestgreen; }
+  .panel-accordion .panel-accordion-navigation.view {
+    border-left: 1px solid orange; }
+    .panel-accordion .panel-accordion-navigation.view > a > .name {
+      color: orange; }
+  .panel-accordion .panel-accordion-navigation.field {
+    border-left: 1px solid cornflowerblue; }
+    .panel-accordion .panel-accordion-navigation.field > a > .name {
+      color: cornflowerblue; }
+    .panel-accordion .panel-accordion-navigation.field.fieldset {
+      border-left: 1px solid blue; }
+      .panel-accordion .panel-accordion-navigation.field.fieldset > a > .name {
+        color: blue; }
+  .panel-accordion .panel-accordion-navigation > .content {
+    padding: 0.5em;
+    padding-right: 0; }
+  .panel-accordion .panel-accordion-navigation .render-block {
+    position: absolute;
+    top: 2px;
+    right: 5px; }
+    .panel-accordion .panel-accordion-navigation .render-block .time {
+      margin-right: 5px; }
+    .panel-accordion .panel-accordion-navigation .render-block .slow {
+      color: orange; }
+    .panel-accordion .panel-accordion-navigation .render-block .very-slow {
+      color: red; }
+
+.panel-layout-button-bar {
+  margin-left: 1em; }
+
+.comp-checkbox {
+  position: absolute;
+  right: 6px;
+  top: 6px; }
+
+/*# sourceMappingURL=structure.css.map */
